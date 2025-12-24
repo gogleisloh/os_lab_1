@@ -67,5 +67,5 @@ int i_write =0;
 	i_write = 0;
 }
 
-	
+close(file_dest);	
 }

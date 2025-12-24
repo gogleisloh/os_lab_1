@@ -61,9 +61,10 @@ for(int i=0;i<BUFF_SIZE_NAME_FILES;i++)
 
 char bufbuf[kolvo_buf];
 strncpy(bufbuf,buff,kolvo_buf);
+if(strncmp(buff, "exit", 4)!=0){
 if(n_stroki%2==0){write(pipe2[1],"\n",sizeof("\n")); write(pipe2[1],bufbuf, sizeof(char)*kolvo_buf);}
 if(n_stroki%2!=0){write(pipe1[1],"\n",sizeof("\n")); write(pipe1[1],bufbuf, sizeof(char)*kolvo_buf);}
-}
+}}
 write(0,"\n",sizeof("\n"));
 write(0,"\n",sizeof("\n"));
 write(0,"\n",sizeof("\n"));
